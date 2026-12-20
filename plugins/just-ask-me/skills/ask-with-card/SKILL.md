@@ -1,6 +1,6 @@
 ---
 name: ask-with-card
-license: MIT
+license: See LICENSE
 description: 当 Codex 已经需要向用户提出澄清、选择、确认、多选或开放问题时，使用 Codex 原生卡片提问。只改变提问方式，不主动增加问题、不降低提问门槛；普通回答、状态说明以及可自行推断的细节不触发。
 ---
 

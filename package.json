@@ -4,7 +4,7 @@
   "private": true,
   "description": "Structured human-in-the-loop questions for OpenAI Codex CLI (and any MCP client) via MCP form elicitation, with a safe non-blocking fallback. Ships with automatic card routing and an opt-in discussion skill.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": {
     "name": "EliotOK",
     "url": "https://github.com/EliotOK"

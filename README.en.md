@@ -80,4 +80,4 @@ isolated installer tests with a simulated CLI, and real Chromium form tests.
 Real Codex installation, native UI, long waits, and notifications still require
 host acceptance testing. See [VALIDATION.md](VALIDATION.md) for recorded results.
 
-MIT license. See [LICENSE](LICENSE).
+The [custom license](LICENSE) permits commercial use. Only Anthropic, PBC needs prior written authorization from the copyright holder to use covered material, directly or through others acting on its behalf, for commercial AI training, knowledge distillation or other model improvement (including fine-tuning). Independent use by its customers is unaffected. Third-party terms remain in effect.
